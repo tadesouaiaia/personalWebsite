@@ -1,0 +1,119 @@
+[
+  {
+    "name": "POPout",
+    "url": "https://github.com/tadesouaiaia/POPout",
+    "description": "Test for departures from common-variant architecture in the tails of complex traits. Python, C++ and R implementations.",
+    "language": "C++",
+    "archived": false,
+    "fork": false,
+    "featured": true
+  },
+  {
+    "name": "sibArc",
+    "url": "https://github.com/tadesouaiaia/sibArc",
+    "description": "Infer genetic architecture from sibling similarity, with example data and plots.",
+    "language": "Python",
+    "archived": false,
+    "fork": false,
+    "featured": true
+  },
+  {
+    "name": "tails-paper",
+    "url": "https://github.com/tadesouaiaia/tails-paper",
+    "description": "Analysis code, figure generation and reproducibility resources for our 2026 Nature paper.",
+    "language": "Python",
+    "archived": false,
+    "fork": false,
+    "featured": true
+  },
+  {
+    "name": "trackTools",
+    "url": "https://github.com/tadesouaiaia/trackTools",
+    "description": "Tools for adjusting and comparing track-and-field performances.",
+    "language": "Python",
+    "archived": false,
+    "fork": false,
+    "featured": true
+  },
+  {
+    "name": "bridgePRS-website",
+    "url": "https://github.com/tadesouaiaia/bridgePRS-website",
+    "description": "Documentation website for BridgePRS, a method for improving polygenic score portability across ancestries.",
+    "language": null,
+    "archived": false,
+    "fork": false,
+    "featured": false
+  },
+  {
+    "name": "gtfar",
+    "url": "https://github.com/tadesouaiaia/gtfar",
+    "description": "GTFAR source repository.",
+    "language": "Python",
+    "archived": false,
+    "fork": false,
+    "featured": false
+  },
+  {
+    "name": "personalWebsite",
+    "url": "https://github.com/tadesouaiaia/personalWebsite",
+    "description": "The source for this personal academic website.",
+    "language": "HTML",
+    "archived": false,
+    "fork": false,
+    "featured": false
+  },
+  {
+    "name": "prsWorkshop-website",
+    "url": "https://github.com/tadesouaiaia/prsWorkshop-website",
+    "description": "Website and materials for the polygenic risk score workshop.",
+    "language": null,
+    "archived": false,
+    "fork": false,
+    "featured": false
+  },
+  {
+    "name": "rage",
+    "url": "https://github.com/tadesouaiaia/rage",
+    "description": "Rage analysis suite, including Rage, Sage and Mage.",
+    "language": "Go",
+    "archived": false,
+    "fork": false,
+    "featured": false
+  },
+  {
+    "name": "sage",
+    "url": "https://github.com/tadesouaiaia/sage",
+    "description": "SAGE source repository.",
+    "language": "Python",
+    "archived": false,
+    "fork": false,
+    "featured": false
+  },
+  {
+    "name": "sibArc-website",
+    "url": "https://github.com/tadesouaiaia/sibArc-website",
+    "description": "Documentation website for the sibArc sibling-analysis software.",
+    "language": null,
+    "archived": false,
+    "fork": false,
+    "featured": false
+  },
+  {
+    "name": "sunyCourse-website",
+    "url": "https://github.com/tadesouaiaia/sunyCourse-website",
+    "description": "Repository for my SUNY course website.",
+    "language": null,
+    "archived": false,
+    "fork": false,
+    "featured": false
+  },
+  {
+    "name": "tails-website",
+    "url": "https://github.com/tadesouaiaia/tails-website",
+    "description": "Website repository accompanying the work on genetic architecture in trait tails.",
+    "language": null,
+    "archived": false,
+    "fork": false,
+    "featured": false
+  }
+]

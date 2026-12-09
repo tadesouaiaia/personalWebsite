@@ -1,0 +1,44 @@
+[
+  {
+    "slug": "trait-tails",
+    "title": "Genetic architecture in the tails",
+    "tag": "POPout \u00b7 Complex traits",
+    "description": "What makes the extremes of a trait genetically different?",
+    "image": "/assets/img/research/trait-tails.svg"
+  },
+  {
+    "slug": "sibling-similarity",
+    "title": "Sibling similarity",
+    "tag": "sibArc \u00b7 Family genetics",
+    "description": "Using family relationships to understand genetic architecture.",
+    "image": "/assets/img/research/sibling-similarity.svg"
+  },
+  {
+    "slug": "bridgeprs",
+    "title": "Prediction across populations",
+    "tag": "BridgePRS \u00b7 Polygenic scores",
+    "description": "Improving the portability of genetic prediction across ancestries.",
+    "image": "/assets/img/research/bridgeprs.svg"
+  },
+  {
+    "slug": "brain-gene-expression",
+    "title": "Gene expression and the brain",
+    "tag": "Neuropsychiatric biology",
+    "description": "Connecting transcriptional patterns to brain function and disease.",
+    "image": "/assets/img/research/brain-gene-expression.svg"
+  },
+  {
+    "slug": "sequence-analysis",
+    "title": "Computational genomics",
+    "tag": "Sequence analysis \u00b7 RNA-seq",
+    "description": "Methods for turning sequencing data into biological information.",
+    "image": "/assets/img/research/sequence-analysis.svg"
+  },
+  {
+    "slug": "athletic-performance",
+    "title": "The mathematics of athletics",
+    "tag": "Track and field \u00b7 Performance",
+    "description": "Studying performance through geometry, physics, and data.",
+    "image": "/assets/img/research/athletic-performance.svg"
+  }
+]

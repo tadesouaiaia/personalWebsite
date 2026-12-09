@@ -1,0 +1,16 @@
+---
+layout: null
+permalink: /search.json
+---
+[
+{% assign first = true %}
+{% for p in site.pages %}{% if p.layout == 'personal' %}{% unless first %},{% endunless %}{% assign first = false %}
+{"title":{{ p.title | jsonify }},"url":{{ p.url | relative_url | jsonify }},"text":{{ p.content | strip_html | normalize_whitespace | jsonify }},"kind":"Page"}
+{% endif %}{% endfor %}
+{% for p in site.data.publications %},
+{"title":{{ p.title | jsonify }},"url":{{ p.url | jsonify }},"text":{{ p.authors_display | append: ' ' | append: p.venue | append: ' ' | append: p.year | jsonify }},"kind":"Publication"}
+{% endfor %}
+{% for p in site.data.software %},
+{"title":{{ p.name | jsonify }},"url":{{ p.url | jsonify }},"text":{{ p.description | jsonify }},"kind":"Software"}
+{% endfor %}
+]

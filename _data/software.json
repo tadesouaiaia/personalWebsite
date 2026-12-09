@@ -1,0 +1,30 @@
+[
+  {
+    "name": "sibArc",
+    "url": "https://www.sibarc.net/",
+    "logo": "/assets/img/software/sibarc.jpg",
+    "description": "Infer genetic architecture from sibling-trait similarity.",
+    "link_label": "Visit sibArc"
+  },
+  {
+    "name": "BridgePRS",
+    "url": "https://www.bridgeprs.net/",
+    "logo": "/assets/img/software/bridgeprs.png",
+    "description": "Improve polygenic risk prediction across populations using shared genetic effects.",
+    "link_label": "Visit BridgePRS"
+  },
+  {
+    "name": "tailTests",
+    "url": "https://www.tailstests.org/",
+    "logo": "/assets/img/software/tailtests.jpg",
+    "description": "Use POPout to test for departures from common-variant expectations in the tails of complex traits.",
+    "link_label": "Visit tailTests"
+  },
+  {
+    "name": "GitHub",
+    "url": "https://github.com/tadesouaiaia",
+    "logo": "/assets/img/software/github.png",
+    "description": "All other software, including tools under development. See the GitHub page.",
+    "link_label": "Browse repositories"
+  }
+]

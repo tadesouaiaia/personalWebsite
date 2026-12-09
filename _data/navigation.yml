@@ -1,0 +1,13 @@
+- title: Home
+  url: /
+- title: Projects
+  url: /projects/
+- title: Publications
+  url: /publications/
+- title: Software
+  url: /software/
+- title: Teaching
+  url: /teaching/
+- title: Blog
+  url: https://tadesouaiaia.substack.com/
+  external: true
