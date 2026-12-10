@@ -19,7 +19,7 @@
     <script>
       try {
         const saved = localStorage.getItem('site-theme');
-        document.documentElement.dataset.theme = saved || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+          document.documentElement.dataset.theme = saved || 'dark';
       } catch (_) {}
     </script>
     <script src="{{ '/assets/js/personal.js' | relative_url }}" defer></script>
