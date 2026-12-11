@@ -3,18 +3,14 @@
   const type = document.querySelector("#publication-type");
   if (!input || !type) return;
   const entries = [...document.querySelectorAll(".publication")];
-  const count = document.querySelector("#result-count");
   const empty = document.querySelector("#no-results");
   const update = () => {
     const words = input.value.toLocaleLowerCase().trim().split(/\s+/).filter(Boolean);
-    let visible = 0;
     entries.forEach((entry) => {
       const match = words.every((word) => entry.dataset.search.includes(word)) && (!type.value || entry.dataset.type === type.value);
       entry.hidden = !match;
-      if (match) visible++;
     });
-    count.textContent = `${visible} of ${entries.length} entries`;
-    empty.hidden = visible !== 0;
+    empty.hidden = entries.some((entry) => !entry.hidden);
   };
   input.addEventListener("input", update);
   type.addEventListener("change", update);

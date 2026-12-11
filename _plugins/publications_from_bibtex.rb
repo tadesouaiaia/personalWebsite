@@ -14,18 +14,18 @@ module PersonalPublications
   end
 
   def self.category(fields, type)
-    explicit = fields['category'].to_s
-    return 'Article' if explicit.casecmp?('Preprint')
-    return explicit unless explicit.empty?
+    case fields['category'].to_s.downcase
+    when 'article', 'preprint' then return 'Article'
+    when 'abstract', 'conference abstract' then return 'Abstract'
+    when 'book', 'book chapter' then return 'Book'
+    when 'patent' then return 'Patent'
+    end
+
     keywords = fields['keywords'].to_s.downcase
-    return 'Conference abstract' if keywords.include?('conference abstract')
-    return 'Article' if keywords.include?('preprint') || fields['archiveprefix'].to_s.downcase == 'arxiv' || fields['journal'].to_s.downcase == 'arxiv'
-    return 'Book chapter' if %w[incollection inbook].include?(type)
+    return 'Abstract' if keywords.include?('conference abstract')
+    return 'Book' if %w[book incollection inbook].include?(type)
     return 'Patent' if type == 'patent' || fields['url'].to_s.include?('patents.google.com') || fields['publisher'].to_s.match?(/patent/i)
-    return 'Book' if type == 'book'
-    return 'Conference paper' if %w[inproceedings conference].include?(type)
-    return 'Article' if type == 'article'
-    'Other'
+    'Article'
   end
 
   class Generator < Jekyll::Generator
@@ -77,19 +77,6 @@ module PersonalPublications
         rows << [paper, month, rows.length]
       end
       site.data['publications'] = rows.sort_by { |paper, month, index| [-paper['year'].to_i, -month, index] }.map(&:first)
-      # Keep the existing filter UI, adding options for any new BibTeX types.
-      page = site.pages.find { |p| p.data['permalink'] == '/publications/' }
-      if page
-        require 'cgi'
-        categories = site.data['publications'].map { |p| p['category'] }.uniq
-        missing = categories.reject { |c| page.content.include?("<option>#{CGI.escapeHTML(c)}</option>") }
-        unless missing.empty?
-          page.content = page.content.sub(%r{(<select id="publication-type">.*?)(</select>)}m) do
-            opening, closing = Regexp.last_match(1), Regexp.last_match(2)
-            opening + missing.map { |c| "<option>#{CGI.escapeHTML(c)}</option>" }.join + closing
-          end
-        end
-      end
       Jekyll.logger.info 'Publications:', "#{rows.length} entries from #{SOURCE} (year/month descending)"
     end
   end

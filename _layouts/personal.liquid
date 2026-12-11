@@ -22,7 +22,7 @@
           document.documentElement.dataset.theme = saved || 'dark';
       } catch (_) {}
     </script>
-    <script src="{{ '/assets/js/personal.js' | relative_url }}" defer></script>
+    <script src="{{ '/assets/js/personal.js' | relative_url | bust_file_cache }}" defer></script>
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to content</a>

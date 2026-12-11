@@ -6,9 +6,8 @@ eyebrow: Papers & other work
 ---
 
 <div class="resource-bar"><a class="button primary" href="{{ '/assets/bib/papers.bib' | relative_url }}" download>Download BibTeX</a><a class="button" href="https://scholar.google.com/citations?user=eG92K3QAAAAJ">Google Scholar ↗</a><a class="button" href="https://orcid.org/0000-0003-3922-1372">ORCID ↗</a></div>
-<div class="filters"><label>Search publications<input id="publication-search" type="search" placeholder="Title, author, year, or journal…"></label><label>Publication type<select id="publication-type"><option value="">All types</option><option>Article</option><option>Conference abstract</option><option>Book chapter</option><option>Patent</option></select></label></div>
-<p id="result-count" class="result-count" aria-live="polite">{{ site.data.publications.size }} entries</p>
-<p id="no-results" hidden>No matching publications. Try a different search or publication type.</p>
+<div class="filters"><label>Search publications<input id="publication-search" type="search" placeholder="Title, author, year, or journal…"></label><label>Publication type<select id="publication-type"><option value="">All types</option><option>Article</option><option>Abstract</option><option>Book</option><option>Patent</option></select></label></div>
+<p id="no-results" role="status" hidden>No matching publications. Try a different search or publication type.</p>
 {% for paper in site.data.publications %}
 <article class="publication" data-type="{{ paper.category | escape }}" data-search="{{ paper.title | append: ' ' | append: paper.author | append: ' ' | append: paper.venue | append: ' ' | append: paper.year | downcase | escape }}">
   <div class="pub-meta"><span>{{ paper.year }}</span><span>{{ paper.category }}</span></div>
