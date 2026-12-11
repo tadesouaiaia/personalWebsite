@@ -324,10 +324,6 @@ nav a:hover {
 .filters label:last-child {
   flex: 0 1 240px;
 }
-.result-count {
-  font-size: 0.82rem;
-  color: var(--muted);
-}
 .publication {
   padding: 28px 0;
   border-bottom: 1px solid var(--line);
