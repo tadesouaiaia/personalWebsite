@@ -24,11 +24,14 @@ description: Tade Souaiaia is a computational biologist and statistical genetici
     <div class="text-links"><a href="{{ '/projects/' | relative_url }}">Research Projects</a><a href="{{ '/cv/' | relative_url }}">CV</a><a href="https://tadesouaiaia.substack.com/">Substack</a><a href="https://www.youtube.com/user/T0ddDay/featured">YouTube</a></div>
   </div>
 <figure class="portrait" style="
-  --crop-top: 150;
-  --crop-bottom: 80;
+  --crop-top: 100;
+  --crop-bottom: 70;
+  --crop-left: 30;
+  --crop-right: 0;
+  --image-width: 1254;
   --image-height: 1000;
-  --display-width: 180px;
-  --display-height: 180px;
+  --display-width: 200px;
+  --display-height: 150px;
   position: relative;
   width: var(--display-width);
   height: var(--display-height);
@@ -40,17 +43,24 @@ description: Tade Souaiaia is a computational biologist and statistical genetici
     loading="lazy"
     style="
       position: absolute;
-      left: 0;
       top: calc(
         -1 * var(--display-height) * var(--crop-top) /
         (var(--image-height) - var(--crop-top) - var(--crop-bottom))
       );
-      width: 100%;
-      max-width: none;
+      left: calc(
+        -1 * var(--display-width) * var(--crop-left) /
+        (var(--image-width) - var(--crop-left) - var(--crop-right))
+      );
+      width: calc(
+        var(--display-width) * var(--image-width) /
+        (var(--image-width) - var(--crop-left) - var(--crop-right))
+      );
       height: calc(
         var(--display-height) * var(--image-height) /
         (var(--image-height) - var(--crop-top) - var(--crop-bottom))
       );
+      max-width: none;
+      max-height: none;
       display: block;
       margin: 0;
       aspect-ratio: auto;
