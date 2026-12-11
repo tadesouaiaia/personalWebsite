@@ -6,23 +6,21 @@ eyebrow: "sibArc · Family genetics"
 description: "Using family relationships to understand genetic architecture."
 ---
 
-<a class="project-back" href="{{ '/research/' | relative_url }}">← All research projects</a>
+<a class="project-back" href="{{ '/research/trait-tails/#sibling-similarity' | relative_url }}">← Genetic Architecture</a>
 
 <img class="project-hero" src="{{ '/assets/img/research/sibling-similarity.svg' | relative_url }}" alt="" width="680" height="360">
 
 <div class="prose" markdown="1">
 
-## About the project
+If one sibling has an extreme trait value, where should the other fall? sibArc compares observed sibling pairs with the patterns predicted by different models of inheritance.
 
-Sibling resemblance provides a way to investigate the genetic architecture of complex traits. This work connects family-based theoretical expectations with observed patterns in population data.
-
-## Publications
+## Selected publications and software
+{: #publications}
 
 - [Sibling similarity can reveal key insights into genetic architecture](https://doi.org/10.7554/elife.87522) — _eLife_, 2025.
 
-## Software and resources
+### Software
 
-- [sibArc software](https://github.com/tadesouaiaia/sibArc)
-- [sibArc documentation](https://sibarc.net/)
+- [sibArc](https://www.sibarc.net/). Infers genetic architecture from sibling-pair trait data.
 
 </div>

@@ -1,8 +1,33 @@
 /* Separate from personal.css so existing site styling stays untouched. */
+.software-directory-heading {
+  margin: 0 0 16px;
+  font-size: clamp(1.7rem, 3vw, 2.2rem);
+  font-weight: 700;
+  line-height: 1.15;
+}
+.calculator-directory {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px 28px;
+}
+.calculator-directory h2 {
+  margin: 0 0 8px;
+  font-size: 1.17em;
+}
+.calculator-directory ul {
+  margin: 0;
+  padding-inline-start: 22px;
+}
+.calculator-directory li + li {
+  margin-top: 8px;
+}
+.software-packages {
+  margin-top: 36px;
+}
 .software-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 28px;
+  gap: 16px 28px;
 }
 .software-card {
   display: flex;
@@ -30,8 +55,8 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  height: 190px;
-  padding: 24px;
+  height: 112px;
+  padding: 12px 18px;
   background: #fff;
   border-bottom: 1px solid var(--line);
 }
@@ -47,30 +72,34 @@
   color: #243b53;
 }
 .software-card-body {
-  display: flex;
-  flex-direction: column;
   flex: 1;
-  padding: 26px;
+  padding: 12px 16px;
 }
-.software-card h2 {
-  margin: 0 0 12px;
-  font-size: 1.6rem;
+.software-card h3 {
+  margin: 0 0 6px;
+  font-size: 1.4rem;
 }
 .software-card p {
-  margin: 0 0 24px;
+  margin: 0;
   color: var(--muted);
   font-size: 0.98rem;
-  line-height: 1.6;
+  line-height: 1.4;
 }
 .software-card-link {
-  margin-top: auto;
+  margin-inline-start: 0.15em;
   color: var(--accent);
-  font-size: 0.9rem;
+  font-size: 0.7em;
+}
+.card-wide .software-logo {
+  padding: 8px;
+}
+.card-wide .software-logo img {
+  width: 36px;
+  height: 36px;
 }
 @media (max-width: 650px) {
-  .software-grid { grid-template-columns: 1fr; gap: 22px; }
-  .software-logo { height: 160px; }
-  .software-card-body { padding: 22px; }
+  .calculator-directory, .software-grid { grid-template-columns: 1fr; }
+  .software-logo { height: 100px; }
 }
 @media (prefers-reduced-motion: reduce) {
   .software-card { transition: none; }

@@ -4,10 +4,12 @@
   url: /projects/
 - title: Publications
   url: /publications/
-- title: Software
+- title: Software & Tools
   url: /software/
 - title: Teaching
   url: /teaching/
+- title: Media & Podcasts
+  url: /media/
 - title: Blog
   url: https://tadesouaiaia.substack.com/
   external: true

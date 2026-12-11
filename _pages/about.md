@@ -3,16 +3,24 @@ layout: personal
 title: Home
 permalink: /
 home: true
-description: Tade Souaiaia is a computational biologist studying genetic architecture, polygenic prediction, and human variation at SUNY Downstate.
+description: Tade Souaiaia is a computational biologist and statistical geneticist at SUNY Downstate who develops methods and software for studying complex traits.
 ---
 
-<figure class="hero">
-  <img src="{{ '/assets/img/teaching-banner-bright.png' | relative_url }}" width="2048" height="683" alt="Tade Souaiaia speaking to a lecture hall about polygenic score portability" fetchpriority="high">
+<figure class="hero" style="overflow: hidden;">
+  <img
+    src="{{ '/assets/img/banner5.png' | relative_url }}"
+    width="2048" height="683"
+    style="display: block; width: 100%; height: 250px;
+           aspect-ratio: auto; object-fit: fill;
+           margin-top: -24px; margin-bottom: -75px;"
+    alt="Tade Souaiaia speaking to a lecture hall about polygenic score portability"
+    fetchpriority="high">
 </figure>
 <section class="intro" aria-label="About Tade Souaiaia">
   <div>
-    <p class="bio">Tade Souaiaia is a faculty member in the Department of Cell Biology at SUNY Downstate Health Sciences University. His research combines mathematics, statistics, and computational biology to study genetic variation and complex traits.</p>
-    <p>He develops methods for understanding genetic architecture and improving prediction across populations. He teaches statistics and scientific computing, and also studies the mathematics of athletic performance.</p>
+    <p class="bio">Tade Souaiaia is a computational biologist and statistical geneticist in the Department of Cell Biology at SUNY Downstate Health Sciences University. He develops statistical methods and software to study how genetic variants shape complex traits and why the accuracy of genetic prediction varies across individuals and groups.</p>
+    <p>He teaches statistics and scientific computing and collaborates with experimental and clinical researchers to study gene expression in psychiatric and metabolic disease.</p>
+    <p>His experience competing and coaching in track and field informs his research on athletic performance. He builds mathematical models to estimate how wind, altitude, and starting rules affect results, and uses historical data to study how participation and access to competition shape who reaches the elite level.</p>
     <div class="text-links"><a href="{{ '/projects/' | relative_url }}">Research Projects</a><a href="{{ '/cv/' | relative_url }}">CV</a><a href="https://tadesouaiaia.substack.com/">Substack</a><a href="https://www.youtube.com/user/T0ddDay/featured">YouTube</a></div>
   </div>
   <figure class="portrait"><img src="{{ '/assets/img/portrait-bright.png' | relative_url }}" width="220" height="220" alt="Tade Souaiaia" loading="lazy"></figure>

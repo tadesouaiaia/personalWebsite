@@ -15,10 +15,11 @@ module PersonalPublications
 
   def self.category(fields, type)
     explicit = fields['category'].to_s
+    return 'Article' if explicit.casecmp?('Preprint')
     return explicit unless explicit.empty?
     keywords = fields['keywords'].to_s.downcase
     return 'Conference abstract' if keywords.include?('conference abstract')
-    return 'Preprint' if keywords.include?('preprint') || fields['archiveprefix'].to_s.downcase == 'arxiv' || fields['journal'].to_s.downcase == 'arxiv'
+    return 'Article' if keywords.include?('preprint') || fields['archiveprefix'].to_s.downcase == 'arxiv' || fields['journal'].to_s.downcase == 'arxiv'
     return 'Book chapter' if %w[incollection inbook].include?(type)
     return 'Patent' if type == 'patent' || fields['url'].to_s.include?('patents.google.com') || fields['publisher'].to_s.match?(/patent/i)
     return 'Book' if type == 'book'

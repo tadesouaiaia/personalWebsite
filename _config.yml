@@ -142,6 +142,7 @@ exclude:
   - scripts
   - WEBSITE_GUIDE.md
   - CONTENT_SOURCES.md
+  - handoffs/
   - UPDATE_README.md
   - _pages/profiles.md
   - _pages/books.md

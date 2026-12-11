@@ -27,9 +27,9 @@ Ties retain the order of entries in the BibTeX file. Day does not affect sorting
 
 `@article` maps to Article; `@incollection`/`@inbook` to Book chapter;
 `@patent` to Patent; `@book` to Book; `@inproceedings` to Conference paper.
-Use `keywords = {Preprint}` or `keywords = {Conference abstract}` for those
-categories. arXiv entries are recognized automatically. A `category` field can
-explicitly override the type. Any new categories are added to the filter menu.
+Use `keywords = {Conference abstract}` for abstracts. arXiv entries appear under
+Article and retain their venue. A `category` field can explicitly override the
+type. Any new categories are added to the filter menu.
 
 The existing `_data/publications.json` is ignored for publications at build time;
 it can be deleted after verifying the new setup. The old `assets/bib/papers.bib`

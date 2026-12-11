@@ -15,7 +15,7 @@
     <meta property="og:type" content="website">
     <meta property="og:image" content="{{ '/assets/img/teaching-banner-bright.png' | absolute_url }}">
     <link rel="icon" href="{{ '/assets/img/monogram.svg' | relative_url }}" type="image/svg+xml">
-    <link rel="stylesheet" href="{{ '/assets/css/personal.css' | relative_url }}">
+    <link rel="stylesheet" href="{{ '/assets/css/personal.css' | relative_url | bust_file_cache }}">
     <script>
       try {
         const saved = localStorage.getItem('site-theme');
@@ -69,7 +69,7 @@
       <ul id="site-search-results"></ul>
     </dialog>
     <main id="main" class="{% if page.home %}home{% else %}page-shell{% endif %}">
-      {% unless page.home %}
+      {% unless page.home or page.hide_page_heading %}
         <header class="page-heading">
           <h1>{{ page.title }}</h1>
           {% if page.description %}

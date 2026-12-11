@@ -1,44 +1,33 @@
 [
   {
     "slug": "trait-tails",
-    "title": "Genetic architecture in the tails",
-    "tag": "POPout \u00b7 Complex traits",
-    "description": "What makes the extremes of a trait genetically different?",
-    "image": "/assets/img/research/trait-tails.svg"
-  },
-  {
-    "slug": "sibling-similarity",
-    "title": "Sibling similarity",
-    "tag": "sibArc \u00b7 Family genetics",
-    "description": "Using family relationships to understand genetic architecture.",
-    "image": "/assets/img/research/sibling-similarity.svg"
+    "title": "Genetic Architecture",
+    "description": "What can siblings reveal about inheritance? Can the balance between allele counts and effect sizes reveal natural selection?",
+    "image": "/assets/img/research/genetic-architecture.webp"
   },
   {
     "slug": "bridgeprs",
-    "title": "Prediction across populations",
-    "tag": "BridgePRS \u00b7 Polygenic scores",
-    "description": "Improving the portability of genetic prediction across ancestries.",
-    "image": "/assets/img/research/bridgeprs.svg"
+    "title": "Portability, Environment & Disparities",
+    "description": "Why do genetic predictions lose accuracy? New work compares pseudo-siblings and pseudo-strangers to test how genetic estimates vary.",
+    "image": "/assets/img/research/portability-environment.webp"
   },
   {
     "slug": "brain-gene-expression",
-    "title": "Gene expression and the brain",
-    "tag": "Neuropsychiatric biology",
-    "description": "Connecting transcriptional patterns to brain function and disease.",
-    "image": "/assets/img/research/brain-gene-expression.svg"
-  },
-  {
-    "slug": "sequence-analysis",
-    "title": "Computational genomics",
-    "tag": "Sequence analysis \u00b7 RNA-seq",
-    "description": "Methods for turning sequencing data into biological information.",
-    "image": "/assets/img/research/sequence-analysis.svg"
+    "title": "Gene Expression",
+    "description": "Which genes change their activity in disease? How reliably can we measure those changes?",
+    "image": "/assets/img/research/gene-expression.webp"
   },
   {
     "slug": "athletic-performance",
-    "title": "The mathematics of athletics",
-    "tag": "Track and field \u00b7 Performance",
-    "description": "Studying performance through geometry, physics, and data.",
-    "image": "/assets/img/research/athletic-performance.svg"
+    "title": "Athletics and Society",
+    "description": "What makes a performance exceptional? How do the physics of sport and the stories we tell about talent shape the answer?",
+    "image": "/assets/img/research/athletics-society.webp"
+  },
+  {
+    "slug": "other-research",
+    "title": "Other Research Interests",
+    "description": "What can statistics reveal about how populations evolve and who gets timely medical care?",
+    "image": "/assets/img/research/other-research.webp",
+    "full_width": true
   }
 ]
