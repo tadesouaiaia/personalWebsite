@@ -19,14 +19,14 @@ description: Calculate expected sibling percentiles or analyze sibling-pair trai
       </select>
     </label>
     <label for="sibling-heritability">Trait heritability (h², 0 to 1)
-      <input id="sibling-heritability" type="number" min="0" max="1" step="any" value="0.90" required>
+      <input id="sibling-heritability" type="number" min="0" max="1" step="any" value="1" required>
     </label>
   </div>
   <fieldset class="calculator-group" id="sibling-inputs">
     <legend>Known siblings</legend>
     <div class="calculator-fields" id="sibling-percentiles">
       <label>Sibling 1 percentile
-        <input id="sibling-percentile" type="number" min="0.01" max="99.99" step="any" value="99" required>
+        <input id="sibling-percentile" type="number" min="0.01" max="99.99" step="any" value="95" required>
       </label>
     </div>
     <div class="calculator-options">
@@ -48,7 +48,7 @@ description: Calculate expected sibling percentiles or analyze sibling-pair trai
   </fieldset>
   <p id="sibling-error" class="calculator-note" role="status" hidden></p>
   <div id="sibling-results" aria-live="polite">
-    <p class="calculator-result"><span id="sibling-result-label">Most likely sibling trait value (percentile)</span> <output id="sibling-result" aria-live="off">85.24</output></p>
+    <p class="calculator-result"><span id="sibling-result-label">Most likely sibling trait value (percentile)</span> <output id="sibling-result" aria-live="off">79.46</output></p>
   </div>
   <template id="sibling-percentile-template">
     <label><span></span>

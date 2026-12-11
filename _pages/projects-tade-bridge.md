@@ -10,12 +10,14 @@ description: "How the population and context in which we make a prediction affec
 
 <div class="prose" markdown="1">
 
-Genetic studies have included far more people from some ancestries than others, and that imbalance affects how well polygenic scores work across populations. BridgePRS combines evidence on shared genetic effects across ancestries to improve prediction where data are limited. Developmental history also matters when interpreting genetic findings. People with the same diagnosis can have different early-life experiences, and grouping them together can hide differences that are relevant to genetic studies.
+Genetic studies include far more people from some ancestries than others, and that imbalance affects how well polygenic scores work across populations. BridgePRS combines evidence on shared genetic effects across ancestries to improve prediction where data are limited. Developmental history also matters when interpreting genetic findings. People with the same diagnosis can have different early-life experiences, and grouping them together can hide differences that are relevant to genetic studies.
 
-In cohorts without family records, we’re testing how much an estimated genetic effect depends on who is being compared. For a given variant, we pair unrelated people who carry different versions of it. We compare estimates from genetically similar pairs (**pseudo-siblings**) and genetically distant pairs (**pseudo-strangers**) with estimates from the full cohort to see how much ancestry and other sources of confounding may influence the association.
+Estimated genetic effects are often larger across a population than within a family. Population estimates can pick up differences in ancestry and environment that go along with a variant. Comparing two siblings accounts for much of the genetic background and early environment they share.
 {: #ongoing-work}
 
-How well does a model describe genetic variation even within a single population? We compare the distribution of polygenic scores with what we would expect if the direction of a variant’s effect were unrelated to how common it is. Differences can reveal patterns consistent with natural selection. Across populations, we ask when a common marker still tracks the same rare variant and what that means for the accuracy of a score.
+We see a similar drop in estimated effects when we compare **pseudo-siblings**, unrelated people matched on ancestry, polygenic score, geography, or income. For each variant, we compare people who carry different versions of it and use the least similar pairs as **pseudo-strangers**. When the estimated effect shrinks as pairs become more alike, it can point to shared environment or **epistasis**, where a variant’s effect depends on which other variants a person carries.
+
+How well does a model describe genetic variation even within a single population? We are comparing the observed distribution of polygenic scores with the distribution from a model in which a variant’s frequency and the direction of its effect are independent. Differences can reveal patterns consistent with natural selection. Across populations, we ask when a common marker still tracks the same rare variant and what that means for the accuracy of a score.
 
 ## Selected publications and software
 {: #publications}

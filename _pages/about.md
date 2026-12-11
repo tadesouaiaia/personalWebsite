@@ -23,7 +23,40 @@ description: Tade Souaiaia is a computational biologist and statistical genetici
     <p>His experience competing and coaching in track and field informs his research on athletic performance. He builds mathematical models to estimate how wind, altitude, and starting rules affect results, and uses historical data to study how participation and access to competition shape who reaches the elite level.</p>
     <div class="text-links"><a href="{{ '/projects/' | relative_url }}">Research Projects</a><a href="{{ '/cv/' | relative_url }}">CV</a><a href="https://tadesouaiaia.substack.com/">Substack</a><a href="https://www.youtube.com/user/T0ddDay/featured">YouTube</a></div>
   </div>
-  <figure class="portrait"><img src="{{ '/assets/img/portrait-bright.png' | relative_url }}" width="220" height="220" alt="Tade Souaiaia" loading="lazy"></figure>
+<figure class="portrait" style="
+  --crop-top: 150;
+  --crop-bottom: 80;
+  --image-height: 1000;
+  --display-width: 180px;
+  --display-height: 180px;
+  position: relative;
+  width: var(--display-width);
+  height: var(--display-height);
+  overflow: hidden;
+">
+  <img
+    src="{{ '/assets/img/portrait-bright.png' | relative_url }}"
+    alt="Tade Souaiaia"
+    loading="lazy"
+    style="
+      position: absolute;
+      left: 0;
+      top: calc(
+        -1 * var(--display-height) * var(--crop-top) /
+        (var(--image-height) - var(--crop-top) - var(--crop-bottom))
+      );
+      width: 100%;
+      max-width: none;
+      height: calc(
+        var(--display-height) * var(--image-height) /
+        (var(--image-height) - var(--crop-top) - var(--crop-bottom))
+      );
+      display: block;
+      margin: 0;
+      aspect-ratio: auto;
+      object-fit: fill;
+    ">
+</figure>
 </section>
 <section class="section" aria-labelledby="selected-title">
   <div class="section-heading"><h2 id="selected-title">Selected publications</h2><a href="{{ '/publications/' | relative_url }}">All publications →</a></div>
