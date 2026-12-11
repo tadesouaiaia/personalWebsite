@@ -20,7 +20,7 @@ description: Tade Souaiaia is a computational biologist and statistical genetici
   <div>
     <p class="bio">Tade Souaiaia is a computational biologist and statistical geneticist in the Department of Cell Biology at SUNY Downstate Health Sciences University. He develops statistical methods and software to study how genetic variants shape complex traits and why the accuracy of genetic prediction varies across individuals and groups.</p>
     <p>He teaches statistics and scientific computing and collaborates with experimental and clinical researchers to study gene expression in psychiatric and metabolic disease.</p>
-    <p>His experience competing and coaching in track and field informs his research on athletic performance. He builds mathematical models to estimate how wind, altitude, and starting rules affect results, and uses historical data to study how participation and access to competition shape who reaches the elite level.</p>
+    <p>His experience competing and coaching in track and field informs his research on how competitive conditions shape performance and raises a broader question about how social expectations shape how we interpret evidence.</p>
     <div class="text-links"><a href="{{ '/projects/' | relative_url }}">Research Projects</a><a href="{{ '/cv/' | relative_url }}">CV</a><a href="https://tadesouaiaia.substack.com/">Substack</a><a href="https://www.youtube.com/user/T0ddDay/featured">YouTube</a></div>
   </div>
 <figure class="portrait" style="
