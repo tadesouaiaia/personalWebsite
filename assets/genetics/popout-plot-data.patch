@@ -1,0 +1,40 @@
+diff --git a/cpp/src/main.cpp b/cpp/src/main.cpp
+index bdb4f5f..ba890bd 100644
+--- a/cpp/src/main.cpp
++++ b/cpp/src/main.cpp
+@@ -7,0 +8 @@
++#include <iomanip>
+@@ -46,0 +48,4 @@ int main(int argc, char** argv) {
++    program.add_argument("--plotData")
++        .help("Write calculated percentile means to a TSV")
++        .default_value(std::string());
++
+@@ -68,0 +74,11 @@ int main(int argc, char** argv) {
++    const std::string plotPath = program.get<std::string>("--plotData");
++    std::ofstream plot;
++    if (!plotPath.empty()) {
++        plot.open(plotPath);
++        if (!plot) {
++            std::cerr << "ERROR: cannot open plot data file\n";
++            return 1;
++        }
++        plot << "trait\tpercentile\tcount\tobserved\texpected\n" << std::setprecision(17);
++    }
++
+@@ -82,0 +99,10 @@ int main(int argc, char** argv) {
++        if (plot.is_open()) {
++            const auto& bins = pd.bin_results();
++            for (size_t percentile = 0; percentile < bins.size(); ++percentile) {
++                const auto& bin = bins[percentile];
++                if (bin.n > 0) {
++                    plot << name << '\t' << percentile << '\t' << bin.n << '\t'
++                         << bin.mean_prs << '\t' << bin.mean_exp << '\n';
++                }
++            }
++        }
+diff --git a/cpp/src/pop_data.h b/cpp/src/pop_data.h
+index 5f829a4..228400d 100644
+--- a/cpp/src/pop_data.h
++++ b/cpp/src/pop_data.h
+@@ -46,0 +47 @@ public:
++  const std::vector<BinStats>& bin_results() const { return bins; }
